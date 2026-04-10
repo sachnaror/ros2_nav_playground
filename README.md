@@ -78,6 +78,7 @@ Browser UI → visualizes everything
 
 -------
 
+```
 ros2_nav_playground/
 │
 ├── docker/                     # Full container setup
@@ -122,6 +123,7 @@ ros2_nav_playground/
 │
 └── scripts/                   # helper scripts
 
+```
 
 
 -------
