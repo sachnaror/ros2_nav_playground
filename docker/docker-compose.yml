@@ -1,2 +1,28 @@
-# docker-compose.yml
-# This will orchestrate ROS2, Gazebo, rosbridge, and web UI
+# # docker/docker-compose.yml
+
+# version: "3.9"
+
+# services:
+#   ros2_nav:
+#     build: .
+#     container_name: ros2_nav_playground
+
+#     volumes:
+#       - ../ros2_ws:/ros2_ws   # mount your workspace
+
+#     ports:
+#       - "9090:9090"   # rosbridge websocket
+#       - "11311:11311"
+
+#     environment:
+#       - DISPLAY=${DISPLAY}
+#       - QT_X11_NO_MITSHM=1
+
+#     stdin_open: true
+#     tty: true
+
+#     command: >
+#       bash -c "
+#       source /opt/ros/humble/setup.bash &&
+#       ros2 launch rosbridge_server rosbridge_websocket_launch.xml
+#       "
