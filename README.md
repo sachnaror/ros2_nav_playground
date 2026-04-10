@@ -1,24 +1,33 @@
-# ros2_nav_playground
+Robot Navigation Playground is a browser-based simulation lab to understand how robots move, sense and navigate.
 
-Auto-created project repository.
+It simulates core robotics concepts like LiDAR scanning, path planning (A*), costmaps, localization and robot control without requiring ROS or physical hardware.
 
-## Setup
-
-pip install -r requirements.txt
-
-## Run
-
-python main.py
+Built with Python and WebSockets, this project helps developers and learners visualize how robot navigation systems work in real-time.
 
 
-# Start simulation
-ros2 launch turtlebot3_gazebo turtlebot3_world.launch.py
+# robot-navigation-playground
 
-# Start navigation
-ros2 launch nav2_bringup navigation_launch.py
 
-# Start RViz
-ros2 launch nav2_bringup rviz_launch.py
+# 1. Build
+cd ros2_ws
+colcon build
+source install/setup.bash
+
+
+# 2. Terminal 1 → Simulation
+ros2 launch my_robot_gazebo gazebo.launch.py
+
+
+# 3. Terminal 2 → Navigation
+ros2 launch my_robot_navigation navigation.launch.py
+
+
+# 4. Terminal 3 → Bringup / TF / RViz
+ros2 launch my_robot_bringup bringup.launch.py
+
+
+# 5. Terminal 4 → Browser bridge
+ros2 launch rosbridge_server rosbridge_websocket_launch.xml
 
 
 ---------
@@ -79,7 +88,7 @@ Browser UI → visualizes everything
 -------
 
 ```
-ros2_nav_playground/
+robot-navigation-playground/
 │
 ├── docker/                     # Full container setup
 │   ├── Dockerfile
