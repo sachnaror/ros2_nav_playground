@@ -137,7 +137,7 @@ robot-navigation-playground/
 
 -------
 
-
+```
 Browser UI (React / JS)
     ↓ (WebSocket)
 rosbridge_server
@@ -148,4 +148,4 @@ Nav2 Stack
     ↓
 Gazebo (headless simulation)
 
-
+```
